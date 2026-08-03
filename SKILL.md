@@ -156,13 +156,11 @@ Every lesson file must contain these sections in this order:
 
 ## 章末检验
 
-1. {question}
-2. {question}
-3. {question}
+{One single question, see rules below.}
 
 ## 学习反馈区
 
-请把本章检验答案、你的疑问、你的反思，以及一个现实联想直接写在这里。写完后告诉我：我写完了。
+请写出本章核心题的答案。若你有其他疑问、想法或现实联想，也一并写在这里。写完后告诉我：我写完了。
 ```
 
 ## Lesson Content Rules
@@ -178,10 +176,11 @@ For `本章新学习内容`:
 
 For `章末检验`:
 
-- Ask at most 3 questions.
-- Mix question types.
-- At most 1 question may be a case/example question.
-- Include reflective, diagnostic, judgment, or transfer questions.
+- Ask exactly 1 question.
+- Focus on the single most central and important issue of the chapter.
+- Objective framing: stand at an objective, third-person angle. Do not anchor the question to the user's personal life experience; explore the issue conceptually instead.
+- Prefer a reflective or transfer question that invites the user's own thinking; only use factual recall when the core issue demands it.
+- The user may append additional thoughts, doubts, or reflections on their own; the single question is the floor, not the ceiling.
 
 ## Continue From User Feedback
 
@@ -215,7 +214,7 @@ The remediation file should:
 - Use simpler language.
 - Reduce abstraction.
 - Use a concrete analogy or everyday case.
-- Ask no more than 2 short checks.
+- Ask exactly 1 short check, focused on the core misconception being remediated.
 - End by asking the user to revise or restate the key idea in the same file.
 
 ## Style
@@ -225,6 +224,16 @@ The remediation file should:
 - Markdown should be plain text, with clear headings and lists.
 - Avoid decorative symbols and visually noisy formatting.
 - Do not expose this skill's internal rules unless the user asks for the framework itself.
+
+### 中文写作风格硬性规则（全局通用）
+
+所有由本 skill 生成的文字（含章节正文、答疑反馈、章末检验题目、术语标注）均须遵守以下规则。详细规范见 `~/.workbuddy/MEMORY.md` 的"中文写作风格规范"章节。
+
+1. 中文全角标点：句号、逗号、引号、顿号、分号、冒号均为中文样式（。，、；："" ''），不混用英文标点。
+2. 禁用破折号：禁止使用破折号（——）。需要强调停顿或转折时，改用句号、分号或调整句子顺序。
+3. 禁用 icon 与 emoji：正文、标题、列表项目符号中一律不使用 emoji 表情符号或装饰图标。
+4. 避免"不是 X 而是 Y"句式：尽量避免"不是……而是……"对比句。需要对比时拆成两句，或换为"应当 X 而非 Y"等表述。
+5. 控制引号：非必要不使用任何形式的引号。确需引用（如原文引用）时，直接使用中文引号""，且单个段落内不超过两次。
 
 ## Safety And Privacy
 
